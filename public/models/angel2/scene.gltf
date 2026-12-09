@@ -1,0 +1,349 @@
+{
+    "asset" : {
+        "generator" : "Khronos glTF Blender I/O v3.2.43",
+        "version" : "2.0"
+    },
+    "scene" : 0,
+    "scenes" : [
+        {
+            "name" : "Scene",
+            "nodes" : [
+                9
+            ]
+        }
+    ],
+    "nodes" : [
+        {
+            "mesh" : 0,
+            "name" : "default_0"
+        },
+        {
+            "mesh" : 1,
+            "name" : "default_0.001"
+        },
+        {
+            "mesh" : 2,
+            "name" : "default_0.002"
+        },
+        {
+            "children" : [
+                0,
+                1,
+                2
+            ],
+            "name" : "default",
+            "scale" : [
+                0.10000000149011612,
+                0.10000000149011612,
+                0.10000000149011612
+            ]
+        },
+        {
+            "name" : "Lamp.001"
+        },
+        {
+            "children" : [
+                4
+            ],
+            "name" : "Lamp",
+            "rotation" : [
+                0.20722009241580963,
+                -0.1262068748474121,
+                0.8559385538101196,
+                0.4566189646720886
+            ],
+            "scale" : [
+                1,
+                1,
+                0.9999967217445374
+            ],
+            "translation" : [
+                2.4159700870513916,
+                -2.7649900913238525,
+                5.518740177154541
+            ]
+        },
+        {
+            "name" : "Point.001"
+        },
+        {
+            "children" : [
+                6
+            ],
+            "name" : "Point",
+            "translation" : [
+                -0.03781000152230263,
+                -0.3566100001335144,
+                2.8031299114227295
+            ]
+        },
+        {
+            "children" : [
+                3,
+                5,
+                7
+            ],
+            "name" : "Root"
+        },
+        {
+            "children" : [
+                8
+            ],
+            "name" : "Sketchfab_model",
+            "rotation" : [
+                -0.7071068286895752,
+                0,
+                0,
+                0.7071067094802856
+            ]
+        }
+    ],
+    "materials" : [
+        {
+            "doubleSided" : true,
+            "name" : "Scottino.250Ktri.4Ktex_Material_u1_v1",
+            "pbrMetallicRoughness" : {
+                "baseColorTexture" : {
+                    "index" : 0
+                },
+                "metallicFactor" : 0,
+                "roughnessFactor" : 0.6000000238418579
+            }
+        }
+    ],
+    "meshes" : [
+        {
+            "name" : "default_0",
+            "primitives" : [
+                {
+                    "attributes" : {
+                        "POSITION" : 0,
+                        "NORMAL" : 1,
+                        "TEXCOORD_0" : 2
+                    },
+                    "indices" : 3,
+                    "material" : 0
+                }
+            ]
+        },
+        {
+            "name" : "default_0.001",
+            "primitives" : [
+                {
+                    "attributes" : {
+                        "POSITION" : 4,
+                        "NORMAL" : 5,
+                        "TEXCOORD_0" : 6
+                    },
+                    "indices" : 7,
+                    "material" : 0
+                }
+            ]
+        },
+        {
+            "name" : "default_0.002",
+            "primitives" : [
+                {
+                    "attributes" : {
+                        "POSITION" : 8,
+                        "NORMAL" : 9,
+                        "TEXCOORD_0" : 10
+                    },
+                    "indices" : 11,
+                    "material" : 0
+                }
+            ]
+        }
+    ],
+    "textures" : [
+        {
+            "sampler" : 0,
+            "source" : 0
+        }
+    ],
+    "images" : [
+        {
+            "mimeType" : "image/jpeg",
+            "name" : "Scottino.250Ktri.4Ktex_Material_u1_v1_baseColor",
+            "uri" : "Scottino_250Ktri_4Ktex_Material_u1_v1_baseColor.jpg"
+        }
+    ],
+    "accessors" : [
+        {
+            "bufferView" : 0,
+            "componentType" : 5126,
+            "count" : 42518,
+            "max" : [
+                3.3875999450683594,
+                2.981980085372925,
+                32.83982849121094
+            ],
+            "min" : [
+                -2.221519947052002,
+                -4.23829984664917,
+                19.35930061340332
+            ],
+            "type" : "VEC3"
+        },
+        {
+            "bufferView" : 1,
+            "componentType" : 5126,
+            "count" : 42518,
+            "type" : "VEC3"
+        },
+        {
+            "bufferView" : 2,
+            "componentType" : 5126,
+            "count" : 42518,
+            "type" : "VEC2"
+        },
+        {
+            "bufferView" : 3,
+            "componentType" : 5123,
+            "count" : 188331,
+            "type" : "SCALAR"
+        },
+        {
+            "bufferView" : 4,
+            "componentType" : 5126,
+            "count" : 20342,
+            "max" : [
+                2.824310064315796,
+                2.5623700618743896,
+                32.36565017700195
+            ],
+            "min" : [
+                -2.1962499618530273,
+                -3.9006800651550293,
+                19.418529510498047
+            ],
+            "type" : "VEC3"
+        },
+        {
+            "bufferView" : 5,
+            "componentType" : 5126,
+            "count" : 20342,
+            "type" : "VEC3"
+        },
+        {
+            "bufferView" : 6,
+            "componentType" : 5126,
+            "count" : 20342,
+            "type" : "VEC2"
+        },
+        {
+            "bufferView" : 7,
+            "componentType" : 5123,
+            "count" : 82164,
+            "type" : "SCALAR"
+        },
+        {
+            "bufferView" : 8,
+            "componentType" : 5126,
+            "count" : 13021,
+            "max" : [
+                3.376660108566284,
+                2.7885799407958984,
+                32.14393997192383
+            ],
+            "min" : [
+                -1.5645500421524048,
+                -3.8888700008392334,
+                19.414459228515625
+            ],
+            "type" : "VEC3"
+        },
+        {
+            "bufferView" : 9,
+            "componentType" : 5126,
+            "count" : 13021,
+            "type" : "VEC3"
+        },
+        {
+            "bufferView" : 10,
+            "componentType" : 5126,
+            "count" : 13021,
+            "type" : "VEC2"
+        },
+        {
+            "bufferView" : 11,
+            "componentType" : 5123,
+            "count" : 45993,
+            "type" : "SCALAR"
+        }
+    ],
+    "bufferViews" : [
+        {
+            "buffer" : 0,
+            "byteLength" : 510216,
+            "byteOffset" : 0
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 510216,
+            "byteOffset" : 510216
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 340144,
+            "byteOffset" : 1020432
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 376662,
+            "byteOffset" : 1360576
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 244104,
+            "byteOffset" : 1737240
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 244104,
+            "byteOffset" : 1981344
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 162736,
+            "byteOffset" : 2225448
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 164328,
+            "byteOffset" : 2388184
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 156252,
+            "byteOffset" : 2552512
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 156252,
+            "byteOffset" : 2708764
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 104168,
+            "byteOffset" : 2865016
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 91986,
+            "byteOffset" : 2969184
+        }
+    ],
+    "samplers" : [
+        {
+            "magFilter" : 9729,
+            "minFilter" : 9987
+        }
+    ],
+    "buffers" : [
+        {
+            "byteLength" : 3061172,
+            "uri" : "untitled.bin"
+        }
+    ]
+}
